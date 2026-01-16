@@ -1,0 +1,23 @@
+<div class="requests-list">
+  <div class="mb-6 flex items-center justify-between">
+    <div>
+      <h1 class="text-3xl font-bold text-gray-900">Requêtes</h1>
+      <p class="text-gray-600 mt-2">Gestion des requêtes étudiantes</p>
+    </div>
+    <button 
+      *ngIf="authService.hasRole(UserRole.STUDENT)"
+      routerLink="/requests/new"
+      class="px-4 py-2 bg-primary text-white rounded-lg hover:bg-blue-700">
+      <i class="pi pi-plus mr-2"></i>
+      Nouvelle Requête
+    </button>
+  </div>
+
+  <app-data-table
+    [data]="requests"
+    [columns]="columns"
+    [actions]="actions"
+    [loading]="loading()">
+  </app-data-table>
+</div>
+

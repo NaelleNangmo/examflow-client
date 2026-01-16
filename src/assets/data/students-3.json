@@ -1,0 +1,25 @@
+{
+  "data": {
+    "id": "3",
+    "matricule": "IUC2024001",
+    "email": "student@iuc.edu.cm",
+    "firstName": "Étudiant",
+    "lastName": "Test",
+    "fullName": "Étudiant Test",
+    "gender": "M",
+    "status": "ACTIVE",
+    "emailVerified": true,
+    "roles": ["STUDENT"],
+    "permissions": ["grades:read:own", "transcripts:read:own"],
+    "studentStatus": "REGULAR",
+    "regime": "FULL_TIME",
+    "programId": "1",
+    "programName": "Licence Informatique",
+    "levelCode": "L2",
+    "levelId": "2",
+    "promotion": "2024",
+    "enrollmentDate": "2024-09-01T00:00:00Z",
+    "createdAt": "2024-01-01T00:00:00Z"
+  }
+}
+

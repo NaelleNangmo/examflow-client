@@ -1,0 +1,13 @@
+<div class="course-units-list">
+  <div class="mb-6">
+    <h1 class="text-3xl font-bold text-gray-900">Unités d'Enseignement</h1>
+    <p class="text-gray-600 mt-2">Liste des unités d'enseignement</p>
+  </div>
+
+  <app-data-table
+    [data]="courseUnits"
+    [columns]="columns"
+    [loading]="loading()">
+  </app-data-table>
+</div>
+

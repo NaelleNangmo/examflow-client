@@ -1,0 +1,107 @@
+<div class="admin-dashboard">
+  <div class="mb-6">
+    <h1 class="text-3xl font-bold text-gray-900">Tableau de Bord Administrateur</h1>
+    <p class="text-gray-600 mt-2">Vue d'ensemble du système académique</p>
+  </div>
+
+  <!-- KPI Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+    <app-stats-card
+      title="Étudiants"
+      [value]="statistics?.totalStudents || 0"
+      icon="pi pi-users"
+      color="primary"
+      [loading]="loading()">
+    </app-stats-card>
+    
+    <app-stats-card
+      title="Enseignants"
+      [value]="statistics?.totalTeachers || 0"
+      icon="pi pi-user"
+      color="secondary"
+      [loading]="loading()">
+    </app-stats-card>
+    
+    <app-stats-card
+      title="Départements"
+      [value]="statistics?.totalDepartments || 0"
+      icon="pi pi-building"
+      color="accent"
+      [loading]="loading()">
+    </app-stats-card>
+    
+    <app-stats-card
+      title="Programmes"
+      [value]="statistics?.totalPrograms || 0"
+      icon="pi pi-book"
+      color="success"
+      [loading]="loading()">
+    </app-stats-card>
+  </div>
+
+  <!-- Charts -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+    <div class="bg-white rounded-lg shadow-md p-6">
+      <h3 class="text-lg font-semibold mb-4">Évolution des Inscriptions</h3>
+      <p-chart 
+        type="line" 
+        [data]="enrollmentChart"
+        [options]="{
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            }
+          }
+        }"
+        style="height: 300px;">
+      </p-chart>
+    </div>
+
+    <div class="bg-white rounded-lg shadow-md p-6">
+      <h3 class="text-lg font-semibold mb-4">Taux de Réussite par Département</h3>
+      <p-chart 
+        type="bar" 
+        [data]="successRateChart"
+        [options]="{
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 100
+            }
+          }
+        }"
+        style="height: 300px;">
+      </p-chart>
+    </div>
+  </div>
+
+  <!-- Recent Activities -->
+  <div class="bg-white rounded-lg shadow-md p-6">
+    <h3 class="text-lg font-semibold mb-4">Activités Récentes</h3>
+    <div *ngIf="loading()" class="text-center py-8">
+      <i class="pi pi-spin pi-spinner text-2xl text-gray-400"></i>
+    </div>
+    <div *ngIf="!loading() && statistics?.recentActivities?.length === 0" class="text-center py-8 text-gray-500">
+      Aucune activité récente
+    </div>
+    <ul *ngIf="!loading() && statistics?.recentActivities?.length > 0" class="space-y-3">
+      <li *ngFor="let activity of statistics?.recentActivities" class="flex items-center gap-3 p-3 hover:bg-gray-50 rounded-lg">
+        <i class="pi pi-circle-fill text-xs text-primary"></i>
+        <div class="flex-1">
+          <p class="text-sm font-medium">{{ activity.description }}</p>
+          <p class="text-xs text-gray-500">{{ activity.date }}</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+

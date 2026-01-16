@@ -1,0 +1,190 @@
+<div class="container mx-auto p-6">
+  <p-card>
+    <ng-template pTemplate="header">
+      <div class="flex justify-between items-center p-4">
+        <h2 class="text-2xl font-bold">
+          {{ isEditMode ? 'Modifier l\'étudiant' : 'Nouvel étudiant' }}
+        </h2>
+      </div>
+    </ng-template>
+
+    <form [formGroup]="studentForm" (ngSubmit)="onSubmit()" class="space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Matricule -->
+        <div class="flex flex-col">
+          <label for="matricule" class="mb-2 font-medium">Matricule *</label>
+          <input
+            pInputText
+            id="matricule"
+            formControlName="matricule"
+            placeholder="Ex: IUC2024001"
+            [class.ng-invalid]="studentForm.get('matricule')?.invalid && studentForm.get('matricule')?.touched"
+          />
+          <small 
+            class="text-red-500 mt-1" 
+            *ngIf="studentForm.get('matricule')?.invalid && studentForm.get('matricule')?.touched"
+          >
+            Le matricule est requis
+          </small>
+        </div>
+
+        <!-- Prénom -->
+        <div class="flex flex-col">
+          <label for="firstName" class="mb-2 font-medium">Prénom *</label>
+          <input
+            pInputText
+            id="firstName"
+            formControlName="firstName"
+            placeholder="Prénom"
+            [class.ng-invalid]="studentForm.get('firstName')?.invalid && studentForm.get('firstName')?.touched"
+          />
+          <small 
+            class="text-red-500 mt-1" 
+            *ngIf="studentForm.get('firstName')?.invalid && studentForm.get('firstName')?.touched"
+          >
+            Le prénom est requis (minimum 2 caractères)
+          </small>
+        </div>
+
+        <!-- Nom -->
+        <div class="flex flex-col">
+          <label for="lastName" class="mb-2 font-medium">Nom *</label>
+          <input
+            pInputText
+            id="lastName"
+            formControlName="lastName"
+            placeholder="Nom"
+            [class.ng-invalid]="studentForm.get('lastName')?.invalid && studentForm.get('lastName')?.touched"
+          />
+          <small 
+            class="text-red-500 mt-1" 
+            *ngIf="studentForm.get('lastName')?.invalid && studentForm.get('lastName')?.touched"
+          >
+            Le nom est requis (minimum 2 caractères)
+          </small>
+        </div>
+
+        <!-- Email -->
+        <div class="flex flex-col">
+          <label for="email" class="mb-2 font-medium">Email *</label>
+          <input
+            pInputText
+            id="email"
+            formControlName="email"
+            placeholder="email@example.com"
+            [class.ng-invalid]="studentForm.get('email')?.invalid && studentForm.get('email')?.touched"
+          />
+          <small 
+            class="text-red-500 mt-1" 
+            *ngIf="studentForm.get('email')?.invalid && studentForm.get('email')?.touched"
+          >
+            Un email valide est requis
+          </small>
+        </div>
+
+        <!-- Téléphone -->
+        <div class="flex flex-col">
+          <label for="phone" class="mb-2 font-medium">Téléphone</label>
+          <input
+            pInputText
+            id="phone"
+            formControlName="phone"
+            placeholder="+237 6XX XXX XXX"
+          />
+        </div>
+
+        <!-- Genre -->
+        <div class="flex flex-col">
+          <label for="gender" class="mb-2 font-medium">Genre *</label>
+          <p-select
+            formControlName="gender"
+            [options]="genderOptions"
+            placeholder="Sélectionner le genre"
+            optionLabel="label"
+            optionValue="value"
+            [class.ng-invalid]="studentForm.get('gender')?.invalid && studentForm.get('gender')?.touched"
+          ></p-select>
+          <small 
+            class="text-red-500 mt-1" 
+            *ngIf="studentForm.get('gender')?.invalid && studentForm.get('gender')?.touched"
+          >
+            Le genre est requis
+          </small>
+        </div>
+
+        <!-- Date de naissance -->
+        <div class="flex flex-col">
+          <label for="dateOfBirth" class="mb-2 font-medium">Date de naissance</label>
+          <p-datepicker
+            formControlName="dateOfBirth"
+            placeholder="Sélectionner la date"
+            [showIcon]="true"
+            dateFormat="dd/mm/yy"
+          ></p-datepicker>
+        </div>
+
+        <!-- Lieu de naissance -->
+        <div class="flex flex-col">
+          <label for="placeOfBirth" class="mb-2 font-medium">Lieu de naissance</label>
+          <input
+            pInputText
+            id="placeOfBirth"
+            formControlName="placeOfBirth"
+            placeholder="Lieu de naissance"
+          />
+        </div>
+      </div>
+
+      <!-- Adresse -->
+      <div class="flex flex-col">
+        <label for="address" class="mb-2 font-medium">Adresse</label>
+        <input
+          pInputText
+          id="address"
+          formControlName="address"
+          placeholder="Adresse complète"
+        />
+      </div>
+
+      <!-- Contact d'urgence -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="flex flex-col">
+          <label for="emergencyContact" class="mb-2 font-medium">Contact d'urgence</label>
+          <input
+            pInputText
+            id="emergencyContact"
+            formControlName="emergencyContact"
+            placeholder="Nom du contact d'urgence"
+          />
+        </div>
+
+        <div class="flex flex-col">
+          <label for="emergencyPhone" class="mb-2 font-medium">Téléphone d'urgence</label>
+          <input
+            pInputText
+            id="emergencyPhone"
+            formControlName="emergencyPhone"
+            placeholder="+237 6XX XXX XXX"
+          />
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="flex justify-end space-x-4 pt-6">
+        <p-button
+          label="Annuler"
+          severity="secondary"
+          (onClick)="onCancel()"
+          [disabled]="loading()"
+        ></p-button>
+        
+        <p-button
+          label="{{ isEditMode ? 'Modifier' : 'Créer' }}"
+          type="submit"
+          [disabled]="studentForm.invalid || loading()"
+          [loading]="loading()"
+        ></p-button>
+      </div>
+    </form>
+  </p-card>
+</div>

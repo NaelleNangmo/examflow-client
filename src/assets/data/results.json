@@ -1,0 +1,83 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "studentId": "1",
+      "semesterId": "1",
+      "totalCreditsEnrolled": 21,
+      "totalCreditsAcquired": 21,
+      "gpa": 13.5,
+      "rank": 2,
+      "totalStudents": 10,
+      "mention": "ASSEZ_BIEN",
+      "decision": "ADMITTED",
+      "isValidated": true,
+      "publishedAt": "2025-02-20T10:00:00Z",
+      "createdAt": "2025-02-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "studentId": "2",
+      "semesterId": "1",
+      "totalCreditsEnrolled": 21,
+      "totalCreditsAcquired": 21,
+      "gpa": 15.4,
+      "rank": 1,
+      "totalStudents": 10,
+      "mention": "BIEN",
+      "decision": "ADMITTED",
+      "isValidated": true,
+      "publishedAt": "2025-02-20T10:00:00Z",
+      "createdAt": "2025-02-15T10:00:00Z"
+    },
+    {
+      "id": "3",
+      "studentId": "3",
+      "semesterId": "1",
+      "totalCreditsEnrolled": 21,
+      "totalCreditsAcquired": 9,
+      "gpa": 9.4,
+      "rank": 10,
+      "totalStudents": 10,
+      "mention": "PASSABLE",
+      "decision": "ADMITTED_WITH_COMPENSATION",
+      "isValidated": true,
+      "publishedAt": "2025-02-20T10:00:00Z",
+      "createdAt": "2025-02-15T10:00:00Z"
+    },
+    {
+      "id": "4",
+      "studentId": "4",
+      "semesterId": "1",
+      "totalCreditsEnrolled": 21,
+      "totalCreditsAcquired": 21,
+      "gpa": 13.4,
+      "rank": 3,
+      "totalStudents": 10,
+      "mention": "ASSEZ_BIEN",
+      "decision": "ADMITTED",
+      "isValidated": true,
+      "publishedAt": "2025-02-20T10:00:00Z",
+      "createdAt": "2025-02-15T10:00:00Z"
+    },
+    {
+      "id": "5",
+      "studentId": "5",
+      "semesterId": "1",
+      "totalCreditsEnrolled": 6,
+      "totalCreditsAcquired": 6,
+      "gpa": 17.4,
+      "rank": 1,
+      "totalStudents": 1,
+      "mention": "TRES_BIEN",
+      "decision": "ADMITTED",
+      "isValidated": true,
+      "publishedAt": "2025-02-20T10:00:00Z",
+      "createdAt": "2025-02-15T10:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "per_page": 50
+  }
+}

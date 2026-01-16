@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "code": "AA2023",
+      "name": "Année Académique 2023-2024",
+      "startYear": 2023,
+      "endYear": 2024,
+      "startDate": "2023-09-01",
+      "endDate": "2024-08-31",
+      "status": "CLOSED",
+      "isCurrent": false,
+      "createdAt": "2023-08-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "code": "AA2024",
+      "name": "Année Académique 2024-2025",
+      "startYear": 2024,
+      "endYear": 2025,
+      "startDate": "2024-09-01",
+      "endDate": "2025-08-31",
+      "status": "ACTIVE",
+      "isCurrent": true,
+      "createdAt": "2024-08-01T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 2,
+    "per_page": 50
+  }
+}

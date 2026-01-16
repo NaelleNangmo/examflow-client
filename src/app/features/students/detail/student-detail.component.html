@@ -1,0 +1,130 @@
+<div class="container mx-auto p-6" *ngIf="!loading(); else loadingTemplate">
+  <div *ngIf="student; else notFoundTemplate">
+    <p-card>
+      <ng-template pTemplate="header">
+        <div class="flex justify-between items-center p-4">
+          <h2 class="text-2xl font-bold">Détails de l'étudiant</h2>
+          <p-button
+            label="Retour"
+            icon="pi pi-arrow-left"
+            severity="secondary"
+            (onClick)="router.navigate(['/students'])"
+          ></p-button>
+        </div>
+      </ng-template>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Informations personnelles -->
+        <div class="space-y-4">
+          <h3 class="text-lg font-semibold border-b pb-2">Informations personnelles</h3>
+          
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Matricule</label>
+            <span class="text-lg">{{ student.matricule }}</span>
+          </div>
+
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Nom complet</label>
+            <span class="text-lg">{{ student.fullName }}</span>
+          </div>
+
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Email</label>
+            <span class="text-lg">{{ student.email }}</span>
+          </div>
+
+          <div class="flex flex-col" *ngIf="student.phonePrimary">
+            <label class="font-medium text-gray-600">Téléphone</label>
+            <span class="text-lg">{{ student.phonePrimary }}</span>
+          </div>
+
+          <div class="flex flex-col" *ngIf="student.gender">
+            <label class="font-medium text-gray-600">Genre</label>
+            <span class="text-lg">{{ student.gender === 'M' ? 'Masculin' : 'Féminin' }}</span>
+          </div>
+
+          <div class="flex flex-col" *ngIf="student.birthDate">
+            <label class="font-medium text-gray-600">Date de naissance</label>
+            <span class="text-lg">{{ student.birthDate | date:'dd/MM/yyyy' }}</span>
+          </div>
+
+          <div class="flex flex-col" *ngIf="student.birthPlace">
+            <label class="font-medium text-gray-600">Lieu de naissance</label>
+            <span class="text-lg">{{ student.birthPlace }}</span>
+          </div>
+        </div>
+
+        <!-- Informations de contact -->
+        <div class="space-y-4">
+          <h3 class="text-lg font-semibold border-b pb-2">Informations de contact</h3>
+          
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Téléphone secondaire</label>
+            <span class="text-lg">{{ student.phoneSecondary || 'Non renseigné' }}</span>
+          </div>
+
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Contact d'urgence</label>
+            <span class="text-lg">Non disponible</span>
+          </div>
+
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Téléphone d'urgence</label>
+            <span class="text-lg">Non disponible</span>
+          </div>
+
+          <div class="flex flex-col">
+            <label class="font-medium text-gray-600">Statut</label>
+            <span class="text-lg">
+              <span 
+                class="px-2 py-1 rounded text-sm"
+                [class]="student.status === 'ACTIVE' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'"
+              >
+                {{ student.status === 'ACTIVE' ? 'Actif' : 'Inactif' }}
+              </span>
+            </span>
+          </div>
+
+          <div class="flex flex-col" *ngIf="student.createdAt">
+            <label class="font-medium text-gray-600">Date d'inscription</label>
+            <span class="text-lg">{{ student.createdAt | date:'dd/MM/yyyy' }}</span>
+          </div>
+        </div>
+      </div>
+
+      <ng-template pTemplate="footer">
+        <div class="flex justify-end space-x-4">
+          <p-button
+            label="Modifier"
+            icon="pi pi-pencil"
+            severity="warn"
+            (onClick)="router.navigate(['/students', student.id, 'edit'])"
+          ></p-button>
+        </div>
+      </ng-template>
+    </p-card>
+  </div>
+</div>
+
+<ng-template #loadingTemplate>
+  <div class="flex justify-center items-center h-64">
+    <i class="pi pi-spinner pi-spin text-4xl text-blue-500"></i>
+  </div>
+</ng-template>
+
+<ng-template #notFoundTemplate>
+  <div class="container mx-auto p-6">
+    <p-card>
+      <div class="text-center py-8">
+        <i class="pi pi-exclamation-triangle text-6xl text-yellow-500 mb-4"></i>
+        <h3 class="text-xl font-semibold mb-2">Étudiant non trouvé</h3>
+        <p class="text-gray-600 mb-4">L'étudiant demandé n'existe pas ou a été supprimé.</p>
+        <p-button
+          label="Retour à la liste"
+          icon="pi pi-arrow-left"
+          (onClick)="router.navigate(['/students'])"
+        ></p-button>
+      </div>
+    </p-card>
+  </div>
+</ng-template>

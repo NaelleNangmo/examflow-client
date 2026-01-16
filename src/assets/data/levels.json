@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "code": "L1",
+      "name": "Licence 1",
+      "programId": "1",
+      "programName": "Licence Informatique",
+      "order": 1,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "code": "L2",
+      "name": "Licence 2",
+      "programId": "1",
+      "programName": "Licence Informatique",
+      "order": 2,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "code": "L3",
+      "name": "Licence 3",
+      "programId": "1",
+      "programName": "Licence Informatique",
+      "order": 3,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "code": "M1",
+      "name": "Master 1",
+      "programId": "3",
+      "programName": "Master Informatique",
+      "order": 1,
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "code": "M2",
+      "name": "Master 2",
+      "programId": "3",
+      "programName": "Master Informatique",
+      "order": 2,
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "per_page": 50
+  }
+}

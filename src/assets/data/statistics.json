@@ -1,0 +1,31 @@
+{
+  "data": {
+    "totalStudents": 1250,
+    "totalTeachers": 85,
+    "totalDepartments": 5,
+    "totalPrograms": 12,
+    "totalCourseUnits": 45,
+    "activeSemester": "S1-2024-2025",
+    "enrollmentTrend": [
+      { "year": "2020", "count": 800 },
+      { "year": "2021", "count": 950 },
+      { "year": "2022", "count": 1100 },
+      { "year": "2023", "count": 1200 },
+      { "year": "2024", "count": 1250 }
+    ],
+    "successRateByDepartment": [
+      { "departmentId": "1", "departmentName": "Informatique", "successRate": 78.5 },
+      { "departmentId": "2", "departmentName": "Gestion", "successRate": 82.3 },
+      { "departmentId": "3", "departmentName": "Droit", "successRate": 75.8 },
+      { "departmentId": "4", "departmentName": "Génie Civil", "successRate": 80.1 },
+      { "departmentId": "5", "departmentName": "Sciences", "successRate": 77.9 }
+    ],
+    "recentUsers": [],
+    "recentActivities": [
+      { "description": "Nouvel étudiant inscrit: Jean Dupont", "date": "2024-12-29T10:30:00Z" },
+      { "description": "Notes validées pour UE INF201", "date": "2024-12-29T09:15:00Z" },
+      { "description": "Nouveau semestre créé: S2-2024-2025", "date": "2024-12-28T14:20:00Z" }
+    ]
+  }
+}
+

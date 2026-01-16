@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "studentId": "1",
+      "studentName": "Jean Étudiant",
+      "requestType": "GRADE_APPEAL",
+      "subject": "Contestation note INF102",
+      "description": "Je conteste la note de l'examen en Algorithmique. J'estime que ma réponse était correcte.",
+      "status": "PENDING",
+      "priority": "MEDIUM",
+      "assignedTo": "7",
+      "createdAt": "2025-02-01T10:00:00Z",
+      "updatedAt": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "studentId": "3",
+      "studentName": "Pierre Martin",
+      "requestType": "SPECIAL_CASE",
+      "subject": "Absence justifiée à l'examen",
+      "description": "Absence justifiée pour raison médicale (certificat fourni).",
+      "status": "APPROVED",
+      "priority": "HIGH",
+      "assignedTo": "8",
+      "createdAt": "2025-01-20T10:00:00Z",
+      "updatedAt": "2025-01-25T14:00:00Z"
+    },
+    {
+      "id": "3",
+      "studentId": "2",
+      "studentName": "Marie Dupont",
+      "requestType": "TRANSCRIPT_REQUEST",
+      "subject": "Demande de relevé de notes",
+      "description": "Demande d'un relevé de notes officiel pour inscription en Master.",
+      "status": "IN_REVIEW",
+      "priority": "NORMAL",
+      "assignedTo": "10",
+      "createdAt": "2025-02-10T10:00:00Z",
+      "updatedAt": "2025-02-15T11:00:00Z"
+    },
+    {
+      "id": "4",
+      "studentId": "4",
+      "studentName": "Sophie Bernard",
+      "requestType": "GRADE_APPEAL",
+      "subject": "Révision de copie",
+      "description": "Demande de révision de ma copie d'examen pour la note finale.",
+      "status": "PENDING",
+      "priority": "NORMAL",
+      "assignedTo": "9",
+      "createdAt": "2025-02-05T10:00:00Z",
+      "updatedAt": "2025-02-05T10:00:00Z"
+    },
+    {
+      "id": "5",
+      "studentId": "5",
+      "studentName": "Luc Ndong",
+      "requestType": "EXEMPTION",
+      "subject": "Demande de dérogation",
+      "description": "Demande d'exemption pour cours optionnel conflictuel.",
+      "status": "REJECTED",
+      "priority": "LOW",
+      "assignedTo": "7",
+      "createdAt": "2025-01-15T10:00:00Z",
+      "updatedAt": "2025-01-30T15:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "per_page": 50
+  }
+}

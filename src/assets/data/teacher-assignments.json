@@ -1,0 +1,63 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "courseUnitId": "1",
+      "courseUnitCode": "INF101",
+      "teacherId": "1",
+      "teacherName": "Jean Dupont",
+      "semesterId": "1",
+      "semesterCode": "S1-2024",
+      "assignmentDate": "2024-08-15",
+      "createdAt": "2024-08-15T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "courseUnitId": "2",
+      "courseUnitCode": "INF102",
+      "teacherId": "2",
+      "teacherName": "Marie Durand",
+      "semesterId": "1",
+      "semesterCode": "S1-2024",
+      "assignmentDate": "2024-08-15",
+      "createdAt": "2024-08-15T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "courseUnitId": "3",
+      "courseUnitCode": "INF201",
+      "teacherId": "1",
+      "teacherName": "Jean Dupont",
+      "semesterId": "1",
+      "semesterCode": "S1-2024",
+      "assignmentDate": "2024-08-15",
+      "createdAt": "2024-08-15T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "courseUnitId": "4",
+      "courseUnitCode": "INF202",
+      "teacherId": "2",
+      "teacherName": "Marie Durand",
+      "semesterId": "1",
+      "semesterCode": "S1-2024",
+      "assignmentDate": "2024-08-15",
+      "createdAt": "2024-08-15T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "courseUnitId": "7",
+      "courseUnitCode": "MGT101",
+      "teacherId": "4",
+      "teacherName": "Sophie Bernard",
+      "semesterId": "1",
+      "semesterCode": "S1-2024",
+      "assignmentDate": "2024-08-15",
+      "createdAt": "2024-08-15T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "per_page": 50
+  }
+}

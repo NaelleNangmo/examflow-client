@@ -1,0 +1,7 @@
+<router-outlet></router-outlet>
+<p-toast position="top-right"></p-toast>
+<app-loader 
+  *ngIf="isLoading()" 
+  [message]="loadingMessage()"
+  [fullScreen]="true">
+</app-loader>

@@ -1,0 +1,106 @@
+<div class="main-layout flex flex-col h-screen bg-gray-50">
+  <!-- Header -->
+  <header class="bg-white shadow-sm border-b border-gray-200">
+    <div class="flex items-center justify-between px-4 py-3">
+      <div class="flex items-center">
+        <button 
+          (click)="toggleSidebar()"
+          class="lg:hidden mr-4 p-2 hover:bg-gray-100 rounded-lg">
+          <i class="pi pi-bars text-xl"></i>
+        </button>
+        <h1 class="text-xl font-bold text-primary">IUC Academic Portal</h1>
+      </div>
+      
+      <div class="flex items-center gap-4">
+        <button class="p-2 hover:bg-gray-100 rounded-lg relative">
+          <i class="pi pi-bell text-xl"></i>
+          <span class="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
+        </button>
+        
+        <div class="flex items-center gap-2">
+          <p-avatar 
+            [label]="currentUser()?.fullName?.charAt(0) || 'U'"
+            shape="circle"
+            size="normal"
+            styleClass="bg-primary">
+          </p-avatar>
+          <div class="hidden md:block">
+            <p class="text-sm font-medium">{{ currentUser()?.fullName }}</p>
+            <p class="text-xs text-gray-500">{{ currentUser()?.roles?.[0] || '' }}</p>
+          </div>
+        </div>
+        
+        <button 
+          (click)="logout()"
+          class="p-2 hover:bg-gray-100 rounded-lg">
+          <i class="pi pi-sign-out text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="flex flex-1 overflow-hidden">
+    <!-- Sidebar -->
+    <aside 
+      class="bg-white border-r border-gray-200 w-64 hidden lg:block overflow-y-auto">
+      <nav class="p-4">
+        <ul class="space-y-2">
+          <li *ngFor="let item of menuItems">
+            <a 
+              [routerLink]="item.routerLink"
+              routerLinkActive="bg-primary text-white"
+              [routerLinkActiveOptions]="{exact: false}"
+              class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 transition-colors">
+              <i [class]="item.icon" class="text-lg"></i>
+              <span>{{ item.label }}</span>
+            </a>
+            
+            <!-- Sous-menu -->
+            <ul *ngIf="item.items" class="ml-8 mt-2 space-y-1">
+              <li *ngFor="let subItem of item.items">
+                <a 
+                  *ngIf="subItem.visible !== false"
+                  [routerLink]="subItem.routerLink"
+                  routerLinkActive="text-primary font-medium"
+                  class="flex items-center gap-2 px-4 py-2 rounded-lg hover:bg-gray-50 text-sm">
+                  <i [class]="subItem.icon" class="text-sm"></i>
+                  <span>{{ subItem.label }}</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Mobile Sidebar -->
+    <p-drawer 
+      [visible]="sidebarVisible()"
+      (visibleChange)="sidebarVisible.set($event)"
+      position="left"
+      [modal]="true"
+      [dismissible]="true"
+      styleClass="w-64">
+      <nav class="p-4">
+        <ul class="space-y-2">
+          <li *ngFor="let item of menuItems">
+            <a 
+              [routerLink]="item.routerLink"
+              (click)="sidebarVisible.set(false)"
+              routerLinkActive="bg-primary text-white"
+              class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 transition-colors">
+              <i [class]="item.icon" class="text-lg"></i>
+              <span>{{ item.label }}</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </p-drawer>
+
+    <!-- Main Content -->
+    <main class="flex-1 overflow-y-auto p-6">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>
+

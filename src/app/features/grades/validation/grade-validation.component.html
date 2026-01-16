@@ -1,0 +1,14 @@
+<div class="grade-validation">
+  <div class="mb-6">
+    <h1 class="text-3xl font-bold text-gray-900">Validation des Notes</h1>
+    <p class="text-gray-600 mt-2">Notes en attente de validation</p>
+  </div>
+
+  <app-data-table
+    [data]="pendingGrades"
+    [columns]="columns"
+    [actions]="actions"
+    [loading]="loading()">
+  </app-data-table>
+</div>
+

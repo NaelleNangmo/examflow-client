@@ -1,0 +1,72 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "userId": "3",
+      "matricule": "TEACH001",
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "fullName": "Jean Dupont",
+      "email": "teacher@iuc.edu.cm",
+      "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=teacher1",
+      "grade": "LECTURER",
+      "specialty": "Programmation",
+      "teacherType": "FULL_TIME",
+      "departmentId": "1",
+      "departmentName": "Département Informatique",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": "4",
+      "matricule": "TEACH002",
+      "firstName": "Marie",
+      "lastName": "Durand",
+      "fullName": "Marie Durand",
+      "email": "teacher2@iuc.edu.cm",
+      "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=teacher2",
+      "grade": "LECTURER",
+      "specialty": "Bases de Données",
+      "teacherType": "FULL_TIME",
+      "departmentId": "1",
+      "departmentName": "Département Informatique",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "userId": "5",
+      "matricule": "TEACH003",
+      "firstName": "Pierre",
+      "lastName": "Martin",
+      "fullName": "Pierre Martin",
+      "email": "teacher3@iuc.edu.cm",
+      "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=teacher3",
+      "grade": "LECTURER",
+      "specialty": "Réseaux",
+      "teacherType": "FULL_TIME",
+      "departmentId": "1",
+      "departmentName": "Département Informatique",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "userId": "6",
+      "matricule": "TEACH004",
+      "firstName": "Sophie",
+      "lastName": "Bernard",
+      "fullName": "Sophie Bernard",
+      "email": "teacher4@iuc.edu.cm",
+      "photoUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=teacher4",
+      "grade": "LECTURER",
+      "specialty": "Gestion",
+      "teacherType": "FULL_TIME",
+      "departmentId": "2",
+      "departmentName": "Département Gestion",
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 4,
+    "per_page": 50
+  }
+}

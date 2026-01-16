@@ -1,0 +1,68 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "code": "LIC-INFO",
+      "name": "Licence Informatique",
+      "departmentId": "1",
+      "departmentName": "Département d'Informatique",
+      "duration": 3,
+      "durationUnit": "YEARS",
+      "credits": 180,
+      "status": "ACTIVE",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "code": "LIC-GESTION",
+      "name": "Licence Gestion",
+      "departmentId": "2",
+      "departmentName": "Département de Gestion",
+      "duration": 3,
+      "durationUnit": "YEARS",
+      "credits": 180,
+      "status": "ACTIVE",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "code": "MASTER-INFO",
+      "name": "Master Informatique",
+      "departmentId": "1",
+      "departmentName": "Département d'Informatique",
+      "duration": 2,
+      "durationUnit": "YEARS",
+      "credits": 120,
+      "status": "ACTIVE",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "code": "LIC-DROIT",
+      "name": "Licence Droit",
+      "departmentId": "3",
+      "departmentName": "Département de Droit",
+      "duration": 3,
+      "durationUnit": "YEARS",
+      "credits": 180,
+      "status": "ACTIVE",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "code": "LIC-SCIENCES",
+      "name": "Licence Sciences",
+      "departmentId": "5",
+      "departmentName": "Département des Sciences",
+      "duration": 3,
+      "durationUnit": "YEARS",
+      "credits": 180,
+      "status": "ACTIVE",
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "per_page": 50
+  }
+}

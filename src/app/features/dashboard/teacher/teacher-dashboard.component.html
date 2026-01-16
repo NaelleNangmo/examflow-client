@@ -1,0 +1,59 @@
+<div class="teacher-dashboard">
+  <div class="mb-6">
+    <h1 class="text-3xl font-bold text-gray-900">Tableau de Bord Enseignant</h1>
+    <p class="text-gray-600 mt-2">Vos unités d'enseignement et notes</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+    <app-stats-card
+      title="UE Assignées"
+      [value]="assignments.length"
+      icon="pi pi-book"
+      color="primary"
+      [loading]="loading()">
+    </app-stats-card>
+    
+    <app-stats-card
+      title="Notes en Attente"
+      [value]="pendingGrades"
+      icon="pi pi-file-edit"
+      color="accent"
+      [loading]="loading()">
+    </app-stats-card>
+    
+    <app-stats-card
+      title="Étudiants"
+      [value]="0"
+      icon="pi pi-users"
+      color="secondary"
+      [loading]="loading()">
+    </app-stats-card>
+  </div>
+
+  <div class="bg-white rounded-lg shadow-md p-6">
+    <h3 class="text-lg font-semibold mb-4">Mes Unités d'Enseignement</h3>
+    <div *ngIf="loading()" class="text-center py-8">
+      <i class="pi pi-spin pi-spinner text-2xl text-gray-400"></i>
+    </div>
+    <div *ngIf="!loading() && assignments.length === 0" class="text-center py-8 text-gray-500">
+      Aucune UE assignée
+    </div>
+    <div *ngIf="!loading() && assignments.length > 0" class="space-y-3">
+      <div *ngFor="let assignment of assignments" class="p-4 border border-gray-200 rounded-lg hover:bg-gray-50">
+        <div class="flex items-center justify-between">
+          <div>
+            <h4 class="font-semibold">{{ assignment.courseUnitName }}</h4>
+            <p class="text-sm text-gray-500">{{ assignment.courseUnitCode }}</p>
+          </div>
+          <a 
+            routerLink="/grades/entry"
+            [queryParams]="{ courseUnitId: assignment.courseUnitId }"
+            class="px-4 py-2 bg-primary text-white rounded-lg hover:bg-blue-700 inline-block">
+            Saisir les notes
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

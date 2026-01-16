@@ -1,0 +1,75 @@
+/* TailwindCSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* PrimeNG - Styles are included via @primeuix/styles which is bundled with PrimeNG 21 */
+/* PrimeIcons */
+@import "primeicons/primeicons.css";
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Utilities */
+.text-primary {
+  color: #1e40af;
+}
+
+.bg-primary {
+  background-color: #1e40af;
+}
+
+.text-secondary {
+  color: #10b981;
+}
+
+.bg-secondary {
+  background-color: #10b981;
+}
+
+.text-accent {
+  color: #f59e0b;
+}
+
+.bg-accent {
+  background-color: #f59e0b;
+}
+
+.text-danger {
+  color: #ef4444;
+}
+
+.bg-danger {
+  background-color: #ef4444;
+}

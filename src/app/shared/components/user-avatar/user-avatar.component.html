@@ -1,0 +1,5 @@
+<div [class]="getSizeClass()" class="rounded-full bg-primary text-white flex items-center justify-center font-semibold overflow-hidden">
+  <img *ngIf="photoUrl" [src]="photoUrl" [alt]="name" class="w-full h-full object-cover">
+  <span *ngIf="!photoUrl">{{ getInitials() }}</span>
+</div>
+

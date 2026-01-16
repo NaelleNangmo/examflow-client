@@ -1,0 +1,68 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "studentId": "1",
+      "semesterResultId": "1",
+      "transcriptType": "FINAL",
+      "transcriptNumber": "TR-2024-001",
+      "issueDate": "2025-02-20",
+      "issuedBy": "Secrétariat Académique",
+      "signatureName": "Directeur Académique",
+      "signatureTitle": "Directeur",
+      "isOfficial": true,
+      "qrCode": "QR-CODE-001",
+      "downloadCount": 3,
+      "createdAt": "2025-02-20T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "studentId": "2",
+      "semesterResultId": "2",
+      "transcriptType": "FINAL",
+      "transcriptNumber": "TR-2024-002",
+      "issueDate": "2025-02-20",
+      "issuedBy": "Secrétariat Académique",
+      "signatureName": "Directeur Académique",
+      "signatureTitle": "Directeur",
+      "isOfficial": true,
+      "qrCode": "QR-CODE-002",
+      "downloadCount": 1,
+      "createdAt": "2025-02-20T10:00:00Z"
+    },
+    {
+      "id": "3",
+      "studentId": "3",
+      "semesterResultId": "3",
+      "transcriptType": "PROVISIONAL",
+      "transcriptNumber": "TR-2024-003",
+      "issueDate": "2025-02-20",
+      "issuedBy": "Secrétariat Académique",
+      "signatureName": "Directeur Académique",
+      "signatureTitle": "Directeur",
+      "isOfficial": false,
+      "qrCode": "QR-CODE-003",
+      "downloadCount": 2,
+      "createdAt": "2025-02-20T10:00:00Z"
+    },
+    {
+      "id": "4",
+      "studentId": "4",
+      "semesterResultId": "4",
+      "transcriptType": "FINAL",
+      "transcriptNumber": "TR-2024-004",
+      "issueDate": "2025-02-20",
+      "issuedBy": "Secrétariat Académique",
+      "signatureName": "Directeur Académique",
+      "signatureTitle": "Directeur",
+      "isOfficial": true,
+      "qrCode": "QR-CODE-004",
+      "downloadCount": 0,
+      "createdAt": "2025-02-20T10:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 4,
+    "per_page": 50
+  }
+}

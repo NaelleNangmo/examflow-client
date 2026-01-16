@@ -1,0 +1,15 @@
+<div class="transcripts">
+  <div class="mb-6 flex items-center justify-between">
+    <div>
+      <h1 class="text-3xl font-bold text-gray-900">Relevés de Notes</h1>
+      <p class="text-gray-600 mt-2">Génération et consultation des relevés</p>
+    </div>
+  </div>
+
+  <app-data-table
+    [data]="transcripts"
+    [columns]="columns"
+    [actions]="actions"
+    [loading]="loading()">
+  </app-data-table>
+</div>

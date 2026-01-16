@@ -1,0 +1,25 @@
+<div class="stats-card bg-white rounded-lg shadow-md p-6">
+  <div class="flex items-center justify-between">
+    <div class="flex-1">
+      <p class="text-sm font-medium text-gray-600 mb-1">{{ title }}</p>
+      <p class="text-2xl font-bold text-gray-900" *ngIf="!loading">{{ value }}</p>
+      <div class="animate-pulse bg-gray-200 h-8 w-24 rounded" *ngIf="loading"></div>
+      <div class="flex items-center mt-2" *ngIf="trend !== undefined && !loading">
+        <span [class]="trend >= 0 ? 'text-green-600' : 'text-red-600'" class="text-sm font-medium">
+          <i [class]="trend >= 0 ? 'pi pi-arrow-up' : 'pi pi-arrow-down'" class="mr-1"></i>
+          {{ trend >= 0 ? '+' : '' }}{{ trend }}%
+        </span>
+        <span class="text-xs text-gray-500 ml-2">vs période précédente</span>
+      </div>
+    </div>
+    <div [class]="'bg-' + color + '-100 p-3 rounded-full'">
+      <i [class]="icon" [class.text-primary]="color === 'primary'" 
+         [class.text-secondary]="color === 'secondary'"
+         [class.text-accent]="color === 'accent'"
+         [class.text-danger]="color === 'danger'"
+         [class.text-green-600]="color === 'success'"
+         class="text-2xl"></i>
+    </div>
+  </div>
+</div>
+

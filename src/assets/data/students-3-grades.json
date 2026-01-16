@@ -1,0 +1,43 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "studentId": "3",
+      "studentName": "Étudiant Test",
+      "studentMatricule": "IUC2024001",
+      "courseUnitId": "1",
+      "courseUnitCode": "INF201",
+      "courseUnitName": "Programmation Orientée Objet",
+      "semesterId": "1",
+      "semesterCode": "S1-2024-2025",
+      "sessionType": "NORMAL",
+      "gradeCC": 14,
+      "gradeExam": 16,
+      "gradeFinal": 15.2,
+      "isAbsent": false,
+      "isFraud": false,
+      "status": "FINAL",
+      "enteredAt": "2024-12-15T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "studentId": "3",
+      "studentName": "Étudiant Test",
+      "studentMatricule": "IUC2024001",
+      "courseUnitId": "2",
+      "courseUnitCode": "INF202",
+      "courseUnitName": "Base de Données",
+      "semesterId": "1",
+      "semesterCode": "S1-2024-2025",
+      "sessionType": "NORMAL",
+      "gradeCC": 12,
+      "gradeExam": 13,
+      "gradeFinal": 12.6,
+      "isAbsent": false,
+      "isFraud": false,
+      "status": "FINAL",
+      "enteredAt": "2024-12-15T00:00:00Z"
+    }
+  ]
+}
+

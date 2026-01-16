@@ -1,0 +1,53 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "code": "DEPT001",
+      "name": "Département d'Informatique",
+      "description": "Département chargé de l'enseignement de l'informatique",
+      "headId": "9",
+      "headName": "Chef Département",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "code": "DEPT002",
+      "name": "Département de Gestion",
+      "description": "Département chargé de l'enseignement de la gestion",
+      "headId": "9",
+      "headName": "Chef Département",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "code": "DEPT003",
+      "name": "Département de Droit",
+      "description": "Département chargé de l'enseignement du droit",
+      "headId": "9",
+      "headName": "Chef Département",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "code": "DEPT004",
+      "name": "Département d'Ingénierie",
+      "description": "Département chargé de l'enseignement de l'ingénierie",
+      "headId": "9",
+      "headName": "Chef Département",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "code": "DEPT005",
+      "name": "Département des Sciences",
+      "description": "Département chargé de l'enseignement des sciences",
+      "headId": "9",
+      "headName": "Chef Département",
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "per_page": 50
+  }
+}

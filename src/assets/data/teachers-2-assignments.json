@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "teacherId": "2",
+      "teacherName": "Enseignant Test",
+      "courseUnitId": "1",
+      "courseUnitCode": "INF201",
+      "courseUnitName": "Programmation Orientée Objet",
+      "assignmentType": "RESPONSIBLE",
+      "createdAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "teacherId": "2",
+      "teacherName": "Enseignant Test",
+      "courseUnitId": "2",
+      "courseUnitCode": "INF202",
+      "courseUnitName": "Base de Données",
+      "assignmentType": "RESPONSIBLE",
+      "createdAt": "2024-01-15T00:00:00Z"
+    }
+  ]
+}
+
